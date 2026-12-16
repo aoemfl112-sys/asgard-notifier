@@ -9,7 +9,7 @@ NEW_REFRESH_TOKEN_FILE 경로에 저장해 워크플로가 GitHub Secret으로 �
 import os
 import sys
 from pathlib import Path
-from urllib.parse import urlencode
+from urllib.parse import parse_qs, urlencode, urlparse
 
 import requests
 
@@ -61,8 +61,15 @@ def main() -> int:
         return 1
 
     # 주소 전체를 붙여넣은 경우에도 code 값만 꺼낸다
-    if "code=" in code:
-        code = code.split("code=", 1)[1].split("&", 1)[0]
+    if code.startswith("http"):
+        parsed = urlparse(code)
+        if "kauth.kakao.com" in parsed.netloc:
+            print("로그인 '전' 주소를 붙여넣으셨어요. 로그인 후 https://localhost/?code=... 로 바뀐 주소를 붙여넣어 주세요.")
+            return 1
+        code = parse_qs(parsed.query).get("code", [""])[0]
+        if not code:
+            print("주소에서 code 값을 찾지 못했습니다.")
+            return 1
 
     try:
         tokens = exchange_code(rest_api_key, client_secret, code)
