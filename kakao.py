@@ -62,33 +62,48 @@ def _error_summary(response: requests.Response) -> str:
     return f"{body.get('error') or body.get('code')} {body.get('error_description') or body.get('msg')}"
 
 
-def build_message_text(post: Post) -> str:
+def build_message_text(post: Post, matched_keywords: list[str] | None = None) -> str:
     """알림 본문을 만든다. 공식 글은 앞에 표시를 붙여 커뮤니티 글과 구분한다."""
     badge = "📢 공식" if post.is_official else "💬 커뮤니티"
+    star = f"⭐ {', '.join(matched_keywords)}\n" if matched_keywords else ""
     category = f"[{post.category}] " if post.category else ""
-    text = f"{badge} | {post.source}\n{category}{post.title}"
+    text = f"{star}{badge} | {post.source}\n{category}{post.title}"
     if len(text) > TEXT_LIMIT:
         text = text[: TEXT_LIMIT - 1] + "…"
     return text
 
 
-def build_template(post: Post) -> dict:
-    return {
+def build_template(post: Post, matched_keywords: list[str] | None = None, search_page_url: str = "") -> dict:
+    post_link = {"web_url": post.url, "mobile_web_url": post.url}
+    template = {
         "object_type": "text",
-        "text": build_message_text(post),
-        "link": {"web_url": post.url, "mobile_web_url": post.url},
+        "text": build_message_text(post, matched_keywords),
+        "link": post_link,
         "button_title": "글 보기",
     }
+    if search_page_url:
+        # 버튼 2개: 글 보기 + 검색하기
+        search_link = {"web_url": search_page_url, "mobile_web_url": search_page_url}
+        template["buttons"] = [
+            {"title": "글 보기", "link": post_link},
+            {"title": "검색하기", "link": search_link},
+        ]
+    return template
 
 
-def send_to_me(access_token: str, post: Post) -> None:
+def send_to_me(
+    access_token: str,
+    post: Post,
+    matched_keywords: list[str] | None = None,
+    search_page_url: str = "",
+) -> None:
     response = requests.post(
         MEMO_SEND_URL,
         headers={
             "Authorization": f"Bearer {access_token}",
             "Content-Type": "application/x-www-form-urlencoded;charset=utf-8",
         },
-        data={"template_object": json.dumps(build_template(post), ensure_ascii=False)},
+        data={"template_object": json.dumps(build_template(post, matched_keywords, search_page_url), ensure_ascii=False)},
         timeout=REQUEST_TIMEOUT_SECONDS,
     )
     if response.status_code != 200 or response.json().get("result_code") != 0:

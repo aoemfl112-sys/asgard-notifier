@@ -2,18 +2,22 @@
 
 동작 순서
 1. 모든 출처에서 글 목록 수집
-2. 기록에 없는 새 글만 골라냄 (첫 실행이면 보내지 않고 기록만 함)
-3. 카카오 토큰 갱신 후 새 글을 오래된 순으로 전송
-4. 보낸 글을 기록에 저장
+2. 검색 페이지용 보관 파일(docs/posts.json)에 추가
+3. 기록에 없는 새 글만 골라냄 (첫 실행이면 보내지 않고 기록만 함)
+4. 카카오 토큰 갱신 후 새 글을 오래된 순으로 전송 (관심 키워드는 ⭐ 표시)
+5. 보낸 글을 기록에 저장
 """
 import logging
 import os
 import sys
 from pathlib import Path
 
+import archive
+import config
 import kakao
 import state
 from collect import collect_all
+from keywords import find_matched_keywords
 from sources.base import Post
 
 logger = logging.getLogger("main")
@@ -47,6 +51,11 @@ def save_new_refresh_token(token: str) -> None:
 
 def run() -> int:
     posts, failed_jobs = collect_all()
+    try:
+        added = archive.update_archive(posts)
+        logger.info("검색 페이지 보관함에 %d건 추가", added)
+    except OSError as error:  # 보관 실패가 알림을 막지 않도록
+        logger.warning("보관 파일 저장 실패: %s", error)
     sent_keys = state.load_sent_keys()
 
     if sent_keys is None:
@@ -56,6 +65,14 @@ def run() -> int:
         return 0
 
     new_posts = find_new_posts(posts, set(sent_keys))
+    if config.ONLY_KEYWORD_POSTS:
+        # 키워드 없는 글은 알림 없이 기록만 한다
+        unmatched = [p for p in new_posts if not find_matched_keywords(p, config.WATCH_KEYWORDS)]
+        sent_keys.extend(p.unique_key for p in unmatched)
+        new_posts = [p for p in new_posts if p not in unmatched]
+        if not new_posts:
+            state.save_sent_keys(sent_keys)
+            return 0
     logger.info("새 글 %d건 (수집 실패 출처: %s)", len(new_posts), ", ".join(failed_jobs) or "없음")
     if not new_posts:
         return 0
@@ -69,7 +86,12 @@ def run() -> int:
     skipped = new_posts[MAX_SEND_PER_RUN:]
     for post in to_send:
         try:
-            kakao.send_to_me(token_result.access_token, post)
+            kakao.send_to_me(
+                token_result.access_token,
+                post,
+                find_matched_keywords(post, config.WATCH_KEYWORDS),
+                config.SEARCH_PAGE_URL,
+            )
             sent_keys.append(post.unique_key)
             logger.info("전송: %s", post.title)
         except kakao.KakaoError as error:

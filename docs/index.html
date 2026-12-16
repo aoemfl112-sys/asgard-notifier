@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>아스가르드 정보 검색</title>
+<style>
+  :root {
+    --bg: #f6f6f4; --card: #ffffff; --text: #1d1d1b; --muted: #6b6b66;
+    --line: #e4e4df; --accent: #2f5bd3; --official: #c2410c; --mark: #fff0a8;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #161615; --card: #20201e; --text: #ececea; --muted: #9a9a94;
+      --line: #33332f; --accent: #8aa8ff; --official: #fb923c; --mark: #5a4a00;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 16px/1.5 -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  }
+  header {
+    position: sticky; top: 0; z-index: 1; background: var(--bg);
+    padding: 16px 16px 8px; border-bottom: 1px solid var(--line);
+  }
+  h1 { font-size: 18px; margin: 0 0 10px; }
+  #query {
+    width: 100%; padding: 12px 14px; font-size: 16px; border-radius: 10px;
+    border: 1px solid var(--line); background: var(--card); color: var(--text);
+  }
+  #query:focus { outline: 2px solid var(--accent); border-color: transparent; }
+  .filters { display: flex; gap: 6px; overflow-x: auto; padding: 10px 0 4px; }
+  .filters button {
+    flex: none; padding: 7px 12px; min-height: 36px; border-radius: 999px; font-size: 14px;
+    border: 1px solid var(--line); background: var(--card); color: var(--text); cursor: pointer;
+  }
+  .filters button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
+  #summary { color: var(--muted); font-size: 13px; padding: 8px 16px 0; }
+  ul { list-style: none; margin: 0; padding: 8px 16px 32px; }
+  li { border-bottom: 1px solid var(--line); }
+  li a { display: block; padding: 12px 0; color: inherit; text-decoration: none; }
+  .meta { font-size: 12px; color: var(--muted); display: flex; gap: 8px; flex-wrap: wrap; }
+  .official { color: var(--official); font-weight: 600; }
+  .title { margin-top: 2px; font-size: 15px; }
+  mark { background: var(--mark); color: inherit; border-radius: 2px; }
+  .empty { padding: 40px 16px; text-align: center; color: var(--muted); }
+</style>
+</head>
+<body>
+<header>
+  <h1>아스가르드 정보 검색</h1>
+  <input id="query" type="search" placeholder="검색어 (예: 점검, 룬, 이벤트)" autocomplete="off" enterkeyhint="search">
+  <div class="filters" id="filters" role="group" aria-label="출처 필터"></div>
+</header>
+<div id="summary">불러오는 중…</div>
+<ul id="results"></ul>
+
+<script>
+// 출처 필터 정의: 각 글(record)이 해당 필터에 속하는지 판단하는 함수
+const FILTERS = [
+  { label: "전체", match: () => true },
+  { label: "📢 공식", match: (r) => r.official },
+  { label: "이벤트", match: (r) => r.category === "이벤트" || r.category.includes("이벤트") },
+  { label: "공략", match: (r) => r.category === "공략" || r.category.includes("가이드") },
+  { label: "블로그", match: (r) => r.source === "네이버 블로그" },
+];
+const MAX_SHOWN = 200; // 한 번에 그리는 최대 개수 (휴대폰 성능 고려)
+
+let allRecords = [];
+let activeFilter = 0;
+
+const queryInput = document.getElementById("query");
+const filtersBox = document.getElementById("filters");
+const summary = document.getElementById("summary");
+const results = document.getElementById("results");
+
+// 띄어쓰기/대소문자 무시 비교용
+const normalize = (text) => text.replace(/\s+/g, "").toLowerCase();
+
+function escapeHtml(text) {
+  return text.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+}
+
+// 검색어 부분을 <mark>로 강조 (띄어쓰기가 있는 검색어도 원문에서 찾기 위해 정규식 사용)
+function highlight(title, words) {
+  let html = escapeHtml(title);
+  for (const word of words) {
+    const pattern = word.split("").map((c) => c.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("\\s*");
+    html = html.replace(new RegExp(pattern, "gi"), (m) => `<mark>${m}</mark>`);
+  }
+  return html;
+}
+
+function render() {
+  const words = queryInput.value.trim().split(/\s+/).filter(Boolean);
+  const normalizedWords = words.map(normalize);
+  const filter = FILTERS[activeFilter];
+
+  // 모든 검색어가 제목(또는 말머리)에 들어간 글만 (AND 검색)
+  const matched = allRecords.filter((r) => {
+    if (!filter.match(r)) return false;
+    const haystack = normalize(r.title + " " + r.category);
+    return normalizedWords.every((w) => haystack.includes(w));
+  });
+
+  summary.textContent = words.length
+    ? `"${words.join(" ")}" 검색 결과 ${matched.length}건`
+    : `전체 ${matched.length}건 (최신순)`;
+
+  if (matched.length === 0) {
+    results.innerHTML = `<li class="empty">검색 결과가 없어요. 다른 단어로 찾아보세요.</li>`;
+    return;
+  }
+  results.innerHTML = matched.slice(0, MAX_SHOWN).map((r) => `
+    <li><a href="${escapeHtml(r.url)}" target="_blank" rel="noopener">
+      <div class="meta">
+        ${r.official ? '<span class="official">📢 공식</span>' : ""}
+        <span>${escapeHtml(r.source)}${r.category ? " · " + escapeHtml(r.category) : ""}</span>
+        <span>${escapeHtml(r.seen_at)}</span>
+      </div>
+      <div class="title">${highlight(r.title, words)}</div>
+    </a></li>`).join("");
+}
+
+function renderFilters() {
+  filtersBox.innerHTML = "";
+  FILTERS.forEach((f, i) => {
+    const button = document.createElement("button");
+    button.type = "button";
+    button.textContent = f.label;
+    button.setAttribute("aria-pressed", String(i === activeFilter));
+    button.addEventListener("click", () => {
+      activeFilter = i;
+      renderFilters();
+      render();
+    });
+    filtersBox.appendChild(button);
+  });
+}
+
+// 검색어를 주소에 남겨서 공유/새로고침해도 유지되게 함
+function syncUrl() {
+  const params = new URLSearchParams(location.search);
+  const q = queryInput.value.trim();
+  q ? params.set("q", q) : params.delete("q");
+  history.replaceState(null, "", params.toString() ? `?${params}` : location.pathname);
+}
+
+let debounceTimer;
+queryInput.addEventListener("input", () => {
+  clearTimeout(debounceTimer);
+  debounceTimer = setTimeout(() => { render(); syncUrl(); }, 120);
+});
+
+async function init() {
+  queryInput.value = new URLSearchParams(location.search).get("q") || "";
+  renderFilters();
+  try {
+    // 캐시된 예전 데이터를 보지 않도록 매번 새로 받음
+    const response = await fetch(`posts.json?t=${Date.now()}`);
+    if (!response.ok) throw new Error(`HTTP ${response.status}`);
+    allRecords = await response.json();
+    render();
+  } catch (error) {
+    console.error("posts.json 불러오기 실패", error);
+    summary.textContent = "글 목록을 불러오지 못했어요. 잠시 후 새로고침해 주세요.";
+  }
+}
+init();
+</script>
+</body>
+</html>
