@@ -17,4 +17,4 @@ WATCH_KEYWORDS = ["점검", "보상", "쿠폰", "룬"]
 ONLY_KEYWORD_POSTS = False
 
 # 검색 페이지 주소. 비워두면 알림에 '검색하기' 버튼을 달지 않는다
-SEARCH_PAGE_URL = ""
+SEARCH_PAGE_URL = "https://aoemfl112-sys.github.io/asgard-notifier/"
