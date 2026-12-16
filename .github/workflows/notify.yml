@@ -1,0 +1,47 @@
+name: 아스가르드 새 글 알림
+
+on:
+  schedule:
+    - cron: "*/5 * * * *"   # 5분마다 (GitHub 사정으로 몇 분 늦어질 수 있음)
+  workflow_dispatch:
+
+concurrency:
+  group: notify          # 이전 실행이 끝나기 전에 겹쳐 실행되지 않도록
+  cancel-in-progress: false
+
+permissions:
+  contents: write        # 보낸 글 기록(state/)을 커밋하기 위해 필요
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+
+      - name: 새 글 확인 및 카카오톡 전송
+        env:
+          KAKAO_REST_API_KEY: ${{ secrets.KAKAO_REST_API_KEY }}
+          KAKAO_CLIENT_SECRET: ${{ secrets.KAKAO_CLIENT_SECRET }}
+          KAKAO_REFRESH_TOKEN: ${{ secrets.KAKAO_REFRESH_TOKEN }}
+          NEW_REFRESH_TOKEN_FILE: ${{ runner.temp }}/new_refresh_token
+        run: python main.py
+
+      - name: 갱신된 카카오 토큰을 Secret에 저장
+        if: always() && hashFiles(format('{0}/new_refresh_token', runner.temp)) != ''
+        env:
+          GH_TOKEN: ${{ secrets.GH_PAT }}
+        run: gh secret set KAKAO_REFRESH_TOKEN --repo "$GITHUB_REPOSITORY" < "$RUNNER_TEMP/new_refresh_token"
+
+      - name: 보낸 글 기록 저장
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state/
+          git diff --cached --quiet || (git commit -m "보낸 글 기록 갱신" && git push)

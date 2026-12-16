@@ -1,0 +1,732 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<rss xmlns:activity="http://activitystrea.ms/spec/1.0/"
+     version="2.0">
+
+    
+    
+    
+    
+    
+    
+    <channel>
+        
+            <title><![CDATA[엘더로드의 아스가르드 연구소]]></title>
+            <link><![CDATA[https://blog.naver.com/rsvprzdz?fromRss=true&trackingCode=rss]]></link>
+            <image>
+                <url><![CDATA[http://blogpfthumb.phinf.naver.net/MjAyNDAyMThfMjc3/MDAxNzA4MTk0NTQ2MjI2.v4RpVoZFtE1fNQ789Qc24DcmGrmcpkrUHlCvDaEWkOMg.YzN7fZPa-1e_xlasKb2irtRa18jlNvtD0veNBZeuoHgg.GIF.rsvprzdz/%EC%97%98%EB%8D%94%EB%A1%9C%EB%93%9C.gif/%25EC%2597%2598%25EB%258D%2594%25EB%25A1%259C%25EB%2593%259C.gif?type=m2]]></url>
+                <title><![CDATA[엘더로드의 아스가르드 연구소]]></title>
+                <link><![CDATA[https://blog.naver.com/rsvprzdz?fromRss=true&trackingCode=rss]]></link>
+            </image>
+            <description><![CDATA[안녕하세요, 
+넥슨 클래식 RPG게임
+아스가르드 정보, 공략
+블로그입니다.]]></description>
+            <language>ko</language>
+            <generator>Naver Blog</generator>
+            <pubDate>Wed, 16 Dec 2026 11:01:56 +0900</pubDate>
+
+            <item>
+                <author>rsvprzdz</author>
+                <category><![CDATA[아스가르드 업데이트]]></category>
+                <title><![CDATA[[아스가르드] [라이브서버]10/15 직업 밸런스 개선 리뷰]]></title>
+                <link><![CDATA[https://blog.naver.com/rsvprzdz/224443261458?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/rsvprzdz/224443261458</guid>
+                
+                <description><![CDATA[업데이트 노트 바로가기 안녕하십니까 패치노트 읽어주는 남자 엘더로드입니다. 10월 15일 직업밸런스 개선사항이 라이브서버에 업데이트 되었습니다. 법사는 passing이라 우울하지만 어쨋든 리뷰 레쓰꼬우 먼저 전사입니다. 편의상 검전기준으로 서술하지만 둔전기준으로 보셔도 큰 차이는 없습니다. 소드스페셜 습득 시 패시브 능력치증가 비교입니다. (A1룬 기준입니다.) 추댐, 물방, 물회, 크댐, 공속은 동일하구요 출혈댐증과 소드계열스댐증이 추가되었네요. 소드스페셜을 사용 시 둔기계열 스댐증이 추가되었습니다. 스왑 시 반대계열 댐증이 소폭 증가하네요 (그룬 S3기준 3%) 스증댐은 이미 헤일로에서 증명된 바있는 체감이 꽤 좋은 옵....... <img src="https://blogthumb.pstatic.net/MjAyNjEwMTZfNzcg/MDAxNzkyMDg1NzM4MjQw.HUEAHyt66FDUWyOb6abVOuC2OM_6IAIFCceGnxr2lx0g.rknqLo7ZZJBbnqi8CrTha8Z1x3nlUyJj-4H6_pBItrMg.GIF/%C7%C1%B7%CE%C7%CD%C6%D0%C4%A1%C0%FC%BE%EE%BD%E4%C6%AE.gif?type=s3" />]]></description>
+                <pubDate>Fri, 16 Oct 2026 04:13:58 +0900</pubDate>
+                <tag><![CDATA[아스가르드,밸런스패치,밸패]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
+
+            <item>
+                <author>rsvprzdz</author>
+                <category><![CDATA[아스가르드 업데이트]]></category>
+                <title><![CDATA[[아스가르드] [테스트서버]10/8 대미지스킨 업데이트 리뷰]]></title>
+                <link><![CDATA[https://blog.naver.com/rsvprzdz/224436229287?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/rsvprzdz/224436229287</guid>
+                
+                <description><![CDATA[업데이트 노트 바로가기 안녕하십니까 패치노트 읽어주는 남자 엘더로드입니다. 10월 8일 대미지스킨이 테스트서버에 업데이트 되었습니다. 거두절미하고 리뷰 레쓰꼬우 먼저 대미지 수치 하나만띄우기 OFF시 본섭 테섭 비교입니다. 크리티컬 폰트사이즈가 빠르게 축소되는 본섭과 다르게 테섭은 다음 대미지 표시 전까지 크리티컬 폰트사이즈가 크게 유지됩니다. 이로 인해 폰트가 너무 크다고 느끼는 유저들이 많은 것 같네요 실제로는 본섭/테섭 크리/노크리 폰트사이즈는 거의 같고 자간이 넓어져서 그런지 더 크게 느껴지네요. 개인적으로는 크리 폰트사이즈 축소가 빠르고 부드럽게 올라가는 본섭 이펙트가 더 나은 것 같습니다. 다음으로....... <img src="https://blogthumb.pstatic.net/MjAyNjEwMDlfMjE1/MDAxNzkxNTIxMDMyNTI0.xwKUv5UgZ4gm9QnG2gHwVjHXlese3QNiaDwbMlBqXVEg.XnIJwXpDmGEphEEBICCHFqIbrAa7UBcD9mL7AsKSqJMg.GIF/%B4%EB%B9%CC%C1%F6%BC%F6%C4%A1%C7%CF%B3%AAOFF%C5%D7%BC%B7%C8%A3%B9%DA%C0%AF%B4%D6.gif?type=s3" />]]></description>
+                <pubDate>Fri, 09 Oct 2026 14:21:33 +0900</pubDate>
+                <tag><![CDATA[아스가르드,패치노트,업데이트,테스트서버,대미지스킨,유닛대미지스킨,2026핼러윈]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
+
+            <item>
+                <author>rsvprzdz</author>
+                <category><![CDATA[아스가르드 가이드]]></category>
+                <title><![CDATA[[아스가르드] [중장기목표]초심자용 육성공략 Lv.251 이후(2)]]></title>
+                <link><![CDATA[https://blog.naver.com/rsvprzdz/224421960812?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/rsvprzdz/224421960812</guid>
+                
+                <description><![CDATA[원클릭 목차로 돌아가기 예.. 일신상의 사정과 분량조절 실패로 포스팅이 많이 지연됐습니다. 추리고 추린다는데도 기네요. 메테리얼 문명은 여명셋을 골고루 올리고 도전해보니 곡소리 나오는 것에 비해 난이도가 매우 낮았습니다. 메테리얼 퀘스트에서 폐사한분들의 대부분은 여명의빛을 무기+방패에 몰빵한 방어구 없는 뉴비더라구요.. 누가 이렇게 하라고한건지 참 ㅠ 다음 포스팅 목차입니다. 생각나는대로 적었는데 보시다싶이 많네요. 아무래도 26년 9월 현재 최종컨텐츠인 메테리얼/티아메트레이드는 제거될 가능성이 높구요, 엔네아 하드의 경우 최종컨텐츠는 아니지만 꽤 높은 난이도를 요구하기에 마찬가지로 제거될 가능성이 높습니....... <img src="https://blogthumb.pstatic.net/MjAyNjA5MTlfNjAg/MDAxNzg5ODA0MTY1MzM5.5HArQf1ON36ZN0W-MtMy9s4KciACdPmM_T1kilaf8QYg.1F_vMb2BUk0mbfsoT1Am6PT882URnlhwxlm6XYwGVgYg.GIF/고진감래.gif?type=s3" />]]></description>
+                <pubDate>Thu, 24 Sep 2026 20:03:29 +0900</pubDate>
+                <tag><![CDATA[아스가르드,아스,아스뉴비,아스초보,아스가이드,아스공략,드래곤보석,이아,3차팬던트,메테리얼,멘크마,세트효과]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
+
+            <item>
+                <author>rsvprzdz</author>
+                <category><![CDATA[아스가르드 가이드]]></category>
+                <title><![CDATA[[아스가르드] [단기목표]초심자용 육성공략 Lv.251 이후(1)]]></title>
+                <link><![CDATA[https://blog.naver.com/rsvprzdz/224415893906?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/rsvprzdz/224415893906</guid>
+                
+                <description><![CDATA[원클릭 목차로 돌아가기 분량조절 실패로 단기목표 중장기목표 최종목표 3편으로 나누어 포스팅 진행합니다.. 포스팅 기준은 무자본을 기준으로 작성되기 때문에 멘트 문명 입성 관련해서는 다음 포스팅에서 다뤄질 예정입니다. (지갑전사형 여러분들은 순서가 맞지 않아도 양해해주세요) <img src="https://blogthumb.pstatic.net/MjAyNjA5MDNfMTk3/MDAxNzg4NDMyNDgxNzMy.kHnyheYway39YcrEZhsH4au1TurwDKVPIHhsQCAmD0wg.RaRj-2vB6KKclqOh-xMtdaGWbGbAIMG_9aSdgQI8Y58g.JPEG/%B5%BF%C0%FC.jpg?type=s3" />]]></description>
+                <pubDate>Fri, 18 Sep 2026 12:03:31 +0900</pubDate>
+                <tag><![CDATA[아스가르드,아스,아스초보,아스뉴비,아스가이드,아스공략,여명장비,아스여명,여명강화,성장부스터,아스부스터,아스펫]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
+
+            <item>
+                <author>rsvprzdz</author>
+                <category><![CDATA[아스가르드 가이드]]></category>
+                <title><![CDATA[[아스가르드] [쾌속성장6,7]초심자용 육성공략 Lv232~251]]></title>
+                <link><![CDATA[https://blog.naver.com/rsvprzdz/224397664725?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/rsvprzdz/224397664725</guid>
+                
+                <description><![CDATA[원클릭 목차로 돌아가기 영상이 많네요.. (길이가 긴것들은 배속 걸어뒀습니다.) 일단 목표한 251달성과 멘트문명 클리어 공략까지는 포스팅을 마쳤습니다. 251에 멘트문명까지 퀘스트를 완료했으면 남은건 호크마던전 열심히 돌아서 파밍한 재화들 열심히 팔고 글로드 모아서 부스터 2, 3, 4 ~ 순서대로 뚫는 것이 1차 목표가 되겠네요. (중간 중간 스킬 포인트도 구매) 다음 포스팅에서 찾아뵙겠습니다. 감사합니다. 궁금하신 점은 댓글로 문의해주세요. <img src="https://blogthumb.pstatic.net/MjAyNjA4MzBfNCAg/MDAxNzg4MDY2MjI3MzQ0.4pVK9ActpBlL9l4X3imN6VQroDejX9THNRtbqhnFHZUg.YFTb_hkwQe4WXefLjieJ7teJK7YMWJTbu-E6CoXj08kg.JPEG/%BD%C3%B9%AB%B7%E8.jpg?type=s3" />]]></description>
+                <pubDate>Tue, 01 Sep 2026 19:49:23 +0900</pubDate>
+                <tag><![CDATA[아스가르드,아스,아스초보,아스뉴비,아스가이드,아스공략,케테르던전,케테르,멘트문명,멘트퀘스트,엔네아,엔네아공략,레이드공략]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
+
+            <item>
+                <author>rsvprzdz</author>
+                <category><![CDATA[아스가르드 가이드]]></category>
+                <title><![CDATA[[아스가르드] [쾌속성장5]초심자용 육성공략 Lv212~232]]></title>
+                <link><![CDATA[https://blog.naver.com/rsvprzdz/224394356645?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/rsvprzdz/224394356645</guid>
+                
+                <description><![CDATA[원클릭 목차로 돌아가기 슬슬 렙업에 허덕이는 구간입니다.(쩔좀요) 아니무스는 미션때문이라도 왠만하면 그룹방이 있습니다. 들어가서 쩔받는 느낌으로 저주, 그룹버프류만 넣어도 안팅기니까 눈치보지 마시고 합류해서 사냥 같이하세요. 독고다이 스타일이라 굳이 혼자하겠다는 분은 저도 굳이 안말립니다.. 각종 파밍템들 시세는 거래소에서 직접 확인해주세요. (물어봐도 답장안해드려요) 추가하거나 수정이 필요한 내용은 댓글로 알려주시면 감사드리겠습니다. 궁금하신 점은 댓글로 문의해주세요. <img src="https://blogthumb.pstatic.net/MjAyNjA4MjlfNzMg/MDAxNzg3OTM0ODI1Nzg2.a0NOESKHtFg5DF4tghNY_Qn6ZYbuGw_KzfgqYlHGsv4g.dUTbWwhg6gIzGxlcuSJo2Zz3jsrvjli5tXA6c-H_PmAg.GIF/강화실패.gif?type=s3" />]]></description>
+                <pubDate>Sat, 29 Aug 2026 18:53:20 +0900</pubDate>
+                <tag><![CDATA[아스가르드,아스,아스뉴비,아스초보,아스가이드,아스공략,쾌속성장,아스가르드인벤토리,아스파밍,아스잡템,쌀먹게임,2D온라인게임,아기자기한게임,넥슨게임,RPG게임,클래식RPG]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
+
+            <item>
+                <author>rsvprzdz</author>
+                <category><![CDATA[아스가르드 가이드]]></category>
+                <title><![CDATA[[아스가르드] [쾌속성장3,4]초심자용 육성공략 Lv175~212]]></title>
+                <link><![CDATA[https://blog.naver.com/rsvprzdz/224392320627?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/rsvprzdz/224392320627</guid>
+                
+                <description><![CDATA[원클릭 목차로 돌아가기 똥개훈련 퀘스트는 시간이 참 오래걸리네요.. 이쯤 되면 사실 성장퀘스트를 통한 레벨업은 다들 감 잡으셔서 공략이 없어도 수월하게 진행하십니다. 생략할 수 있는 부분은 과감하게 생략하고 넘어갈게요 궁금하신 점은 댓글로 문의해주세요. <img src="https://blogthumb.pstatic.net/MjAyNjA4MjdfMTQ0/MDAxNzg3ODA5ODYwOTU3.LIMYH1lEeF__8S5PMDE2KxL9xeEelBWH0j_yFSw8UOcg.5ruLm2zeRC1upmLXD4Z-pXIOUvu6enK6DWRFgxU5Fi0g.GIF/택배요.gif?type=s3" />]]></description>
+                <pubDate>Thu, 27 Aug 2026 18:48:33 +0900</pubDate>
+                <tag><![CDATA[아스가르드,아스,아스초보,아스뉴비,아스가이드,아스공략,쾌속성장,프라이트나이트,메트론,클래식RPG,2D온라인게임,넥슨게임,쌀먹게임]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
+
+            <item>
+                <author>rsvprzdz</author>
+                <category><![CDATA[아스가르드 가이드]]></category>
+                <title><![CDATA[[아스가르드] [쾌속성장2]초심자용 육성공략 Lv156~175]]></title>
+                <link><![CDATA[https://blog.naver.com/rsvprzdz/224389866622?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/rsvprzdz/224389866622</guid>
+                
+                <description><![CDATA[원클릭 목차로 돌아가기 무자본으로 육성해도 충분히 재밌네요. 무자본 난이도가 벅차게 느껴지시는 분은 성장 부스터 1단계(1000캐시)정도만 구매해도 5셀 강화되어있는 타락천사 장비세트를 주기 때문에 난이도가 확 낮아지는 체험을 할 수 있을거에요. 해당 가이드는 월간패스인 이아 중 무료패스를 제외하고는 그 어떤 이벤트나 캐시아이템 현질이 없는 쌩 무자본 캐릭터 기준으로 작성중입니다. 때문에 실제로 플레이 해보시면 각종 이벤트 혜택이나, 소규모 과금만으로도 가이드보다 훨씬 쉽게 게임 진행이 가능할거에요. 궁금하신 점은 댓글로 문의해주세요. <img src="https://blogthumb.pstatic.net/MjAyNjA4MjVfMTYx/MDAxNzg3NjQ0NTQ3OTE0.OM5KbdqGnewd0NNyCx_N2yh5mg_Dh6YthdXS7omMGWcg.tllakclNmpdHj6Yp_WH0pF7vKx-vpnKZjx07LD-9T-gg.PNG/막을수없으셈.png?type=s3" />]]></description>
+                <pubDate>Tue, 25 Aug 2026 17:08:02 +0900</pubDate>
+                <tag><![CDATA[아스가르드,아스,아스초보,아스뉴비,아스가이드,아스공략,쾌속성장,아스퀘스트,아스레이드,쌀먹게임,RPG게임,넥슨게임,아기자기한게임,2D온라인게임,클래식RPG]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
+
+            <item>
+                <author>rsvprzdz</author>
+                <category><![CDATA[아스가르드 가이드]]></category>
+                <title><![CDATA[[아스가르드] [쾌속성장2]초심자용 육성공략 Lv.97~156]]></title>
+                <link><![CDATA[https://blog.naver.com/rsvprzdz/224388868895?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/rsvprzdz/224388868895</guid>
+                
+                <description><![CDATA[원클릭 목차로 돌아가기 표기해드리는 진행레벨은 개인의 몹잡는 수 / 성장부스터 여부 / 이벤트 여부에 따라 좀 더 높거나 낮을 수 있습니다. 참고용으로만 적은 것이니 '난 왜 레벨이 더 낮지?'라는 고민은 안하셔도 됩니다. 현신과 현신강화는 이해하기 어려울 수 있습니다. 따로 글로 정리해 드리기 전까지만 공홈..보세요.. 궁금하신 점은 댓글로 문의해주세요. <img src="https://blogthumb.pstatic.net/MjAyNjA4MjRfMjA1/MDAxNzg3NTA2MDkzMDQ5.Fw1ZY3hkChAgIJtfJgPHVlo-A-FR1JrmRJFZO91CEGQg.R83uh3eAIJvY38zQnqr4BLv9XE2PNKqjlbCji9owZNEg.GIF/김두한.gif?type=s3" />]]></description>
+                <pubDate>Mon, 24 Aug 2026 20:27:00 +0900</pubDate>
+                <tag><![CDATA[아스가르드,아스,클래식RPG,RPG게임,넥슨게임,2D온라인게임,아스복귀,쌀먹게임,아스초보,아스뉴비,아스공략,아스가이드]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
+
+            <item>
+                <author>rsvprzdz</author>
+                <category><![CDATA[아스가르드 가이드]]></category>
+                <title><![CDATA[[아스가르드] [쾌속성장1]초심자용 육성공략 Lv.90~97]]></title>
+                <link><![CDATA[https://blog.naver.com/rsvprzdz/224387953964?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/rsvprzdz/224387953964</guid>
+                
+                <description><![CDATA[원클릭 목차로 돌아가기 백지상태로 쓰는 것 보다 기존 것 검수하고 수정하는게 더 오래걸리네요 궁금하신 점은 댓글로 문의해주세요. <img src="https://blogthumb.pstatic.net/MjAyNjA4MjNfODQg/MDAxNzg3NDcyMTQ4NzA1.jzXpOGhsOJ3enw5x5NHMg9xv91A3BACaPS0WugRqDKUg.i5K8mNq2L-fOuXz0b8UXY1RTn_wP-3FP97rc3iS8ONog.JPEG/ebb6cd375ada6d71ab4181d1a1e46b86.jpg?type=s3" />]]></description>
+                <pubDate>Mon, 24 Aug 2026 01:58:05 +0900</pubDate>
+                <tag><![CDATA[아스가르드,아스,아스초보,아스육성법,아스가이드,2D온라인게임,넥슨게임,RPG게임,쾌속성장,성장퀘스트,윈터안타곤,플레임웨폰,선악퀘스트,아스뉴비,쌀먹게임]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
+
+            <item>
+                <author>rsvprzdz</author>
+                <category><![CDATA[아스가르드 가이드]]></category>
+                <title><![CDATA[[아스가르드] [쾌속성장1]초심자용 육성공략 Lv.50~90]]></title>
+                <link><![CDATA[https://blog.naver.com/rsvprzdz/224387953416?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/rsvprzdz/224387953416</guid>
+                
+                <description><![CDATA[원클릭 목차로 돌아가기 궁금하신 점은 댓글로 문의해주세요. <img src="https://blogthumb.pstatic.net/MjAyNjA4MjNfMTE3/MDAxNzg3NDI0OTc4Njgy.f1d83KH4HFshIjLlyvd-cEm920xFVitMrIykHhIVaZMg.Tsl-RQOwWgNzspXnfrx3ufuicNbiILrcFElpsLu9DdQg.GIF/따봉페페.gif?type=s3" />]]></description>
+                <pubDate>Mon, 24 Aug 2026 01:56:48 +0900</pubDate>
+                <tag><![CDATA[아스가르드,아스,RPG게임,넥슨게임,2D온라인게임,쌀먹게임,아스뉴비,아스초보,아스가이드,아스육성법,쾌속성장,성장퀘스트,호크마던전]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
+
+            <item>
+                <author>rsvprzdz</author>
+                <category><![CDATA[아스가르드 가이드]]></category>
+                <title><![CDATA[[아스가르드] [쾌속성장1]초심자용 육성공략 Lv.1~50]]></title>
+                <link><![CDATA[https://blog.naver.com/rsvprzdz/224387952878?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/rsvprzdz/224387952878</guid>
+                
+                <description><![CDATA[원클릭 목차로 돌아가기 궁금하신 점은 댓글로 문의해주세요. <img src="https://blogthumb.pstatic.net/MjAyNjA4MjJfMjEx/MDAxNzg3NDA1MTgzMTEw.H_2wVT-2uu5khAoHYzHGTwNEJT7HlRew4eCzvc_WDaUg.WuylDNudKwbEaGJGWnT3gDUt4y7G66-5ZwyuSx3JCpEg.JPEG/아쎄이기합.jpeg?type=s3" />]]></description>
+                <pubDate>Mon, 24 Aug 2026 01:55:31 +0900</pubDate>
+                <tag><![CDATA[아스가르드,아스,넥슨게임,고전게임,RPG게임,2D온라인게임,아스가이드,아스육성법,쾌속성장,성장퀘스트,쌀먹게임,아스뉴비]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
+
+            <item>
+                <author>rsvprzdz</author>
+                <category><![CDATA[아스가르드 가이드]]></category>
+                <title><![CDATA[[아스가르드] 초심자용 튜토리얼 ~ 게임세팅 공략]]></title>
+                <link><![CDATA[https://blog.naver.com/rsvprzdz/224387952096?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/rsvprzdz/224387952096</guid>
+                
+                <description><![CDATA[원클릭 목차로 돌아가기 궁금하신 점은 댓글로 문의해주세요. <img src="https://blogthumb.pstatic.net/MjAyNjA4MjJfMzUg/MDAxNzg3Mzk4ODM5MjUx.PuG1ez7tJ26LN4HMbbtMZvGipqrK0dvy7bVMkbxqk_cg.9mkp5N5hDConkc_Mm40q7KXLBHMXqH3cqSu8mOKl7sQg.JPEG/뉴비페페.jpeg?type=s3" />]]></description>
+                <pubDate>Mon, 24 Aug 2026 01:53:49 +0900</pubDate>
+                <tag><![CDATA[아스가르드,아스,넥슨게임,고전게임,아스육성법,아스가이드,아스가르드세팅,쌀먹게임,2D온라인게임,RPG게임,엘더로드]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
+
+            <item>
+                <author>rsvprzdz</author>
+                <category><![CDATA[아스가르드 레이드]]></category>
+                <title><![CDATA[[아스가르드] [레이드]메타트론 페이즈3 공략]]></title>
+                <link><![CDATA[https://blog.naver.com/rsvprzdz/223469436772?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/rsvprzdz/223469436772</guid>
+                
+                <description><![CDATA[원클릭 목차로 돌아가기 메타트론 레이드 공략을 마쳤습니다. 포스팅을 마치고 한번 쭉 읽어보았는데, 보기엔 다소 난잡하지만 직접 해보면 어렵지 않게 기믹들을 수행하실 수 있을거라 생각합니다. 잠시간의 휴식기를 가지고 테온레이드 공략으로 찾아뵙겠습니다. 궁금한점은 댓글로 문의주세요. <img src="https://blogthumb.pstatic.net/MjAyNDA2MDVfNDkg/MDAxNzE3NTI5MTUzMDE1.eayut2eqlKDaJAuql2KHNjAdgXdJOC4mK-6fsJVB6pwg.xe5fcbUdX9OJ8JVloliRusoWVmwhVuFD8HVMwZN8dR4g.PNG/보상34.png?type=s3" />]]></description>
+                <pubDate>Wed, 05 Jun 2024 04:30:15 +0900</pubDate>
+                <tag><![CDATA[아스가르드,메타트론,레이드,3페이즈,공략,인과율의궁,말쿠트펜타,파괴의권능,창조의권능,결계,성역,게임,rpg게임,고전게임,인과율에어긋난자,메타트론칭호]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
+
+            <item>
+                <author>rsvprzdz</author>
+                <category><![CDATA[아스가르드 레이드]]></category>
+                <title><![CDATA[[아스가르드] [레이드]메타트론 페이즈2 공략]]></title>
+                <link><![CDATA[https://blog.naver.com/rsvprzdz/223468251214?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/rsvprzdz/223468251214</guid>
+                
+                <description><![CDATA[원클릭 목차로 돌아가기 메타트론 2페이즈 공략입니다. 영상과 움짤에 등장하는 레이드 동료들의 초상권을 보호해주느라 지저분하게 모자이크를 좀 덕지덕지 칠했습니다. 너른 양해 부탁드립니다. 2페이즈는 사실 딜만 충분하다면 어렵지 않게 클리어가 가능합니다. 궁금한점은 댓글로 문의주세요. <img src="https://blogthumb.pstatic.net/MjAyNDA2MDRfMTMz/MDAxNzE3NDMxNDcxODI3.abaLBGCX5Wo_FNZEZq1uqmOvae5j4wFGXan4_AFjFaUg.dcta9i_Vyl3SqoYNM-_TphTTT4xkC6ZjRjYCbyAKmzIg.GIF/회피만렙.gif?type=s3" />]]></description>
+                <pubDate>Tue, 04 Jun 2024 05:13:44 +0900</pubDate>
+                <tag><![CDATA[아스가르드,레이드,메타트론,멘트문명레이드,과부하,스택,타미엘의도움,창세의,기둥,눈알,웨이브,창조의감옥,rpg게임,2d온라인게임,고전게임,게임]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
+
+            <item>
+                <author>rsvprzdz</author>
+                <category><![CDATA[아스가르드 레이드]]></category>
+                <title><![CDATA[[아스가르드] [레이드]메타트론 페이즈1 공략]]></title>
+                <link><![CDATA[https://blog.naver.com/rsvprzdz/223466116652?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/rsvprzdz/223466116652</guid>
+                
+                <description><![CDATA[원클릭 목차로 돌아가기 메타트론 1페이즈 공략입니다. 영상과 움짤에 등장하는 레이드 동료들의 초상권을 보호해주느라 지저분하게 모자이크를 좀 덕지덕지 칠했습니다. 너른 양해 부탁드립니다. 2페이즈와 3페이즈는 분량조절 실패로 시리즈로 빠른 시일 내에 포스팅하겠습니다. 메타트론 레이드 공략 이후엔 천천히 테온레이드, 용레이드 순으로 포스팅예정이오니 참고바랍니다. (사실 용레이드와 테온은 이미 유튜브에 공략이 있긴합니다..) <img src="https://blogthumb.pstatic.net/MjAyNDA2MDFfMjk1/MDAxNzE3MjIxMTQxMjA2.bHN2qPX2fKxbKkVzXRBhCY12s0FYvE_hmsT4zOm387Yg.shiIWNoOc5AMpRQ0GTQDqyHaCHl1KwnFJB1GymBJO3Ig.GIF/천벌.gif?type=s3" />]]></description>
+                <pubDate>Sun, 02 Jun 2024 02:42:32 +0900</pubDate>
+                <tag><![CDATA[아스가르드,레이드,메타트론,멘트문명레이드,천벌,타미엘의도움,그림자게이지,찬란한광휘,광휘의파편,공략,rpg게임,고전게임,클래식rpg,2d온라인게임]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
+
+            <item>
+                <author>rsvprzdz</author>
+                <category><![CDATA[아스가르드 이벤트]]></category>
+                <title><![CDATA[[아스가르드] 이아의축복: 아스운동회 2024 이벤트[종료]]]></title>
+                <link><![CDATA[https://blog.naver.com/rsvprzdz/223455793305?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/rsvprzdz/223455793305</guid>
+                
+                <description><![CDATA[이벤트종료 원클릭 목차로 돌아가기 <img src="https://blogthumb.pstatic.net/MjAyNDA1MjNfMjU3/MDAxNzE2NDMzMTc1NTk1._MQZrmKxTnTTT7GJ5mTXR7mI_BJPeO-mR58r8h0qq1Mg.rbUznuHDuPrVSq8uJNHDaDXSSiKGBoT8Upfh979Gd7Qg.GIF/불타는레이싱.gif?type=s3" />]]></description>
+                <pubDate>Thu, 23 May 2024 13:00:53 +0900</pubDate>
+                <tag><![CDATA[아스가르드,이벤트,이아의축복,아스운동회,불타는레이싱,게임,RPG게임,고전게임,넥슨게임]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
+
+            <item>
+                <author>rsvprzdz</author>
+                <category><![CDATA[아스가르드 정보]]></category>
+                <title><![CDATA[[아스가르드] 장비 부위별 업그레이드]]></title>
+                <link><![CDATA[https://blog.naver.com/rsvprzdz/223434260257?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/rsvprzdz/223434260257</guid>
+                
+                <description><![CDATA[원클릭 목차로 돌아가기 장비의 부위별 업그레이드 정보입니다. 천상계 장비 업그레이드의 경우 고전적인 방법인 알파~입실론 재료류 파밍, 업글북파밍 후 확률업글 시도하는 방법이 있지만 지금은 거의 사장된 컨텐츠라서 따로 다루지 않았습니다. 궁금한점은 댓글로 문의주세요. <img src="https://blogthumb.pstatic.net/MjAyNDA1MDJfNTkg/MDAxNzE0NjM3MTg5NzY3.dhYujaVVac0H5gWzuvMddXqD9U5iNprzU4fjMIOP4ZUg.mnL1YqxapElIIKZStcZQhNbzhaTb0LDfL64VYdAFOmcg.PNG/수석.png?type=s3" />]]></description>
+                <pubDate>Thu, 02 May 2024 17:18:34 +0900</pubDate>
+                <tag><![CDATA[아스가르드,게임,넥슨게임,rpg게임,쌀먹게임,업글,업그레이드,물감모,공속각반,마감귀걸,말쿠트스톤,나이트메어스톤,소일스톤,라이트닝스톤,글레어스톤,스파클링스톤,활성화]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
+
+            <item>
+                <author>rsvprzdz</author>
+                <category><![CDATA[아스가르드 이벤트]]></category>
+                <title><![CDATA[[아스가르드] 이아의축복: 봄맞이 2024 이벤트[종료]]]></title>
+                <link><![CDATA[https://blog.naver.com/rsvprzdz/223427601327?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/rsvprzdz/223427601327</guid>
+                
+                <description><![CDATA[이벤트종료 원클릭 목차로 돌아가기 공략 안보고 가면 혼돈의 도가니탕 트롤은 바로 너 콩콩 미니게임은 숙지지 않은채로 52점팟에 지원하면 자칫 트롤행위로 인해 싸움으로 번질 수 있으니 반드시 숙지, 부캐로 한두번 연습 후에 52점팟 하시기 바랍니다. 경단꼬치가 필요없으면 0점 잠수팟해서 미션만 깨셔도 됩니다. 궁금한점은 댓글로 문의주세요. <img src="https://blogthumb.pstatic.net/MjAyNDA0MjZfMzYg/MDAxNzE0MDg0NTgyNDYw.gSK6rD_PZpBpRmG2iX12QwmtY69YhNMkY07LtfI_oM8g.dKp0AZW9Mie_0mXQSW9aofgC8h84BUdu38Ceu23tjQAg.GIF/이랏샤이마세.gif?type=s3" />]]></description>
+                <pubDate>Fri, 26 Apr 2024 07:57:17 +0900</pubDate>
+                <tag><![CDATA[아스가르드,이벤트,게임,넥슨게임,고전게임,클래식rpg게임,이아의축복,콩콩이,우정게임,미니게임]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
+
+            <item>
+                <author>rsvprzdz</author>
+                <category><![CDATA[아스가르드 정보]]></category>
+                <title><![CDATA[[아스가르드] 글레어/뇌토룡/악몽 장비획득방법]]></title>
+                <link><![CDATA[https://blog.naver.com/rsvprzdz/223423659515?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/rsvprzdz/223423659515</guid>
+                
+                <description><![CDATA[원클릭 목차로 돌아가기 궁금하신 점은 댓글로 문의주세요. 감사합니다. <img src="https://blogthumb.pstatic.net/MjAyNDA0MjBfMjk0/MDAxNzEzNTUxOTQ1ODA4.mNCigl-UwvzxF_Hn1Ii66b2Vi01lm8wQqrIVDY3ei08g.MP3tUdavsv5VUGZSVRNAUJ4xKpek70zeV7RQNs2qtVcg.GIF/너구리솜사탕.gif?type=s3" />]]></description>
+                <pubDate>Mon, 22 Apr 2024 18:34:53 +0900</pubDate>
+                <tag><![CDATA[아스가르드,게임,RPG게임,넥슨게임,고전게임,글리머링,스파클링,글레어,뇌룡,토룡,봉해,봉인해제,해방,딤라이트,루닉,악몽,업그레이드,마력의파편조각,마력의보석,악몽의파편조각,악몽의보석,에니시엔,조각파편모음,깨진거울조각,찬란한용의구슬,용의구슬,빛나는용의구슬,마력의조각파편들]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
+
+            <item>
+                <author>rsvprzdz</author>
+                <category><![CDATA[아스가르드 정보]]></category>
+                <title><![CDATA[[아스가르드] 알아두면 유용한 단축키]]></title>
+                <link><![CDATA[https://blog.naver.com/rsvprzdz/223411853498?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/rsvprzdz/223411853498</guid>
+                
+                <description><![CDATA[원클릭 목차로 돌아가기 궁금한점은 댓글로 문의주세요. 감사합니다. <img src="https://blogthumb.pstatic.net/MjAyNDA0MTBfOTAg/MDAxNzEyNzI2MTg1ODI1.cku3myW6skdE4bZE3kKBkKQ7pm2pdF7ZtGavFP6jl3Mg.x7KvRTDoq0cQ40JCNi2QHS-pJss8dQZE3ap5aq_V-YAg.GIF/고양이타자.gif?type=s3" />]]></description>
+                <pubDate>Thu, 11 Apr 2024 01:31:51 +0900</pubDate>
+                <tag><![CDATA[아스가르드,게임,넥슨게임,RPG게임,단축키,모음,감정표현]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
+
+            <item>
+                <author>rsvprzdz</author>
+                <category><![CDATA[아스가르드 이벤트]]></category>
+                <title><![CDATA[[아스가르드] 넥슨 30주년 이벤트[종료]]]></title>
+                <link><![CDATA[https://blog.naver.com/rsvprzdz/223391797069?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/rsvprzdz/223391797069</guid>
+                
+                <description><![CDATA[이벤트종료 원클릭 목차로 돌아가기 <이벤트상점 목록> 궁금한 점은 댓글로 문의주세요 <img src="https://blogthumb.pstatic.net/MjAyNDAzMjJfMTM1/MDAxNzExMDgxNzU4MDcx.AoT_Tt39nkIGlzaRhbfffga807eIn8zasPn7yzUqifYg.XAXMiWw4YJzMRJSGysJaXQTP432c9Fbvan5H-AABCeMg.PNG/어서와.png?type=s3" />]]></description>
+                <pubDate>Fri, 22 Mar 2024 13:31:13 +0900</pubDate>
+                <tag><![CDATA[아스가르드,이벤트,코인상점,종속,결속,드래곤보석,드래곤포스,30주년,넥슨30주년,RPG게임,넥슨게임,뚜뚜캐쳐]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
+
+            <item>
+                <author>rsvprzdz</author>
+                <category><![CDATA[아스가르드 이벤트]]></category>
+                <title><![CDATA[[아스가르드] 패밀리어 업데이트 기념 이벤트[종료]]]></title>
+                <link><![CDATA[https://blog.naver.com/rsvprzdz/223390903306?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/rsvprzdz/223390903306</guid>
+                
+                <description><![CDATA[이벤트종료 원클릭 목차로 돌아가기 궁금한점은 댓글로 문의주세요. <img src="https://blogthumb.pstatic.net/MjAyNDAzMjJfMTY5/MDAxNzExMDgyMDc5Mjg4.-iWAx6T2zkce0Y0Uy0nT0pVacfYjLd9MW7DmRT37eIUg.CJc1iNFn6JhfPj8jyX7P8puFMbYBmlNc42xktniNToYg.JPEG/ebb6cd375ada6d71ab4181d1a1e46b86.jpg?type=s3" />]]></description>
+                <pubDate>Thu, 21 Mar 2024 17:20:07 +0900</pubDate>
+                <tag><![CDATA[아스가르드,패밀리어,이벤트,뚜뚜,또또,스페셜보스,요기요,응모,비용할인,추가보상]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
+
+            <item>
+                <author>rsvprzdz</author>
+                <category><![CDATA[아스가르드 이벤트]]></category>
+                <title><![CDATA[[아스가르드] 팸PTI 쿠폰 이벤트[종료]]]></title>
+                <link><![CDATA[https://blog.naver.com/rsvprzdz/223390723679?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/rsvprzdz/223390723679</guid>
+                
+                <description><![CDATA[이벤트종료 원클릭 목차로 돌아가기 <img src="https://blogthumb.pstatic.net/MjAyNDAzMjFfMTI2/MDAxNzEwOTk5ODAxNTk1.59nPJ3acLgS6H3UQ0Tq7nT7v0MUcekynNsgqkmNMq4kg.dCbjCnYRrzICACwKd4mh7eiDzjlxp8hF9iTbAIxzZn4g.GIF/공속S3이미지.gif?type=s3" />]]></description>
+                <pubDate>Thu, 21 Mar 2024 14:52:50 +0900</pubDate>
+                <tag><![CDATA[아스가르드,패밀리어,업데이트,이벤트,쿠폰,게임,RPG게임,넥슨게임]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
+
+            <item>
+                <author>rsvprzdz</author>
+                <category><![CDATA[아스가르드 이벤트]]></category>
+                <title><![CDATA[[아스가르드] 슈퍼 부스트 스쿼드 이벤트[종료]]]></title>
+                <link><![CDATA[https://blog.naver.com/rsvprzdz/223390601653?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/rsvprzdz/223390601653</guid>
+                
+                <description><![CDATA[이벤트종료 원클릭 목차로 돌아가기 야차이벤트급 혜자이벤트입니다. 스쿼드캐릭을 아직 안키우신분은 지금이 절호의 기회겠네요. 궁금하신점은 댓글로 문의해주세요. <img src="https://blogthumb.pstatic.net/MjAyNDAzMjFfMTA1/MDAxNzEwOTkyNTIyOTU2.BoKGgnEmuLcm5hUyhc8uvT2O0bHlcCEBYVkCEChl4Pgg.NZYytd1BP69mNMMYxs4JyKtZ9okU6mp92yabZJDZWzwg.PNG/레벨업보상.png?type=s3" />]]></description>
+                <pubDate>Thu, 21 Mar 2024 13:06:34 +0900</pubDate>
+                <tag><![CDATA[아스가르드,이벤트,슈퍼부스트,게임,rpg게임,넥슨게임]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
+
+            <item>
+                <author>rsvprzdz</author>
+                <category><![CDATA[아스가르드 정보]]></category>
+                <title><![CDATA[[아스가르드] 패밀리어 시스템 정리(소환수)]]></title>
+                <link><![CDATA[https://blog.naver.com/rsvprzdz/223386165404?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/rsvprzdz/223386165404</guid>
+                
+                <description><![CDATA[원클릭 목차로 돌아가기 안녕하세요 엘더로드입니다. 오랜만에 대규모 패치입니다만, 캐시로 출시된다면 대규모 과금이 필요한 컨텐츠라서 걱정이 참 많네요. 소견을 밝히자면, 팸 시스템 중 알과 룬을 현금성 재화로 직접 판매하거나 현금성 가챠 아이템을 통해 간접적으로 획득하도록 유도할 경우 많은 유저 이탈이 불보듯 뻔해 보입니다. 몇 안되는 유저 중 고래(핵과금)유저들은 캐시로 출시된다면, 지를사람은 지르겠지만 그러지 않는 유저들은 접겠죠. 현실이든 게임이든 상층부가 존재하려면 떠받치는 중간층과, 지속적인 유입을 통한 하층이 튼튼해야합니다. 지금 아스가르드는 대한민국 인구피라미드와 비슷합니다. 중간을 떠받쳐 주는....... <img src="https://blogthumb.pstatic.net/MjAyNDAzMTZfMjgg/MDAxNzEwNTk1NDkyMjkw.Czk4CjeJqoqUssssvj4m-xZwy7ambwYGmhHLkNcdRwkg.MNGA3qWxZ75af3YBEgebabymVsrxwoEryhaq8UPw-e8g.GIF/공속S3이미지.gif?type=s3" />]]></description>
+                <pubDate>Sun, 17 Mar 2024 16:35:42 +0900</pubDate>
+                <tag><![CDATA[아스가르드,게임,rpg게임,리니지라이크,개고기탕후루,핵과금게임,리니지가르드,패밀리어,팸,소환수,수호동물,장착효과,패시브효과,액티브스킬,패밀리어룬,장작룬,패시브룬,액티브룬,패밀리어교환,봉인]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
+
+            <item>
+                <author>rsvprzdz</author>
+                <category><![CDATA[아스가르드 이벤트]]></category>
+                <title><![CDATA[[아스가르드] 이아의축복: 설날 2024 이벤트[종료]]]></title>
+                <link><![CDATA[https://blog.naver.com/rsvprzdz/223340882462?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/rsvprzdz/223340882462</guid>
+                
+                <description><![CDATA[이벤트종료 원클릭 목차로 돌아가기 <이벤트상점 목록> 패스가격이 3만원으로 낮아진 대신, 구성품을 다소 줄였습니다. 패스의 보상 치장 평가는 2번연속 매우 아쉽다 입니다. (크리스마스껀 재탕에, 이번건 굉장히 안이쁨) 패스없이 받을수 있는 코인상점은 이번에도 혜자네요. <img src="https://blogthumb.pstatic.net/MjAyNDAyMDFfMTUw/MDAxNzA2NzYyMTY1Njc3.2INNOvrydFo2MSBVm-f4YJk0iDvv9DiMCA-23B0M5nsg._f8oBNyvF53FbKmwjnnxp6SJEHkq8E93hb5wUv6xqP8g.PNG.rsvprzdz/240201이아의축복이벤트.png?type=s3" />]]></description>
+                <pubDate>Thu, 01 Feb 2024 15:20:57 +0900</pubDate>
+                <tag><![CDATA[아스가르드,이아의축복,이벤트,이아의권능,칭호,드래곤포스,드포,드래곤보석,드보,코인상점,아이의영광,퍼플크라운,떡국,미션,꽃도령,미니게임,공략,게임,재밌는게임,2D온라인게임,고전게임,넥슨게임,RPG게임,쌀먹게임]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
+
+            <item>
+                <author>rsvprzdz</author>
+                <category><![CDATA[아스가르드 퀘스트]]></category>
+                <title><![CDATA[[아스가르드] 랩마스터The츄베룹MC 칭호퀘스트]]></title>
+                <link><![CDATA[https://blog.naver.com/rsvprzdz/223338688410?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/rsvprzdz/223338688410</guid>
+                
+                <description><![CDATA[원클릭 목차로 돌아가기 해당퀘스트는 필수퀘스트가 아닙니다. 시간빌게이츠가 아니라면 도전하지마십시오. 3부작을 마쳤습니다. 퀘스트를 클리어하고 포스팅을 쓰는 중에 일주일동안 급한일이 생겨 한동안 업로드 하지 못했네요 ㅠㅠ 따듯한 봄이 오기 전에 마쳐서 다행입니다. 여러분도 한번 도전해보세요^^ 나만 당할순 없지^^ 궁금한점은 댓글로 문의해주세요. <img src="https://blogthumb.pstatic.net/MjAyNDAxMjVfMTUw/MDAxNzA2MTI4OTM0OTkz.LbhB8qzZs0OgBAdhW6j93sNXfJvQhNiROkUGid3CabMg.XAXu0HQ0SRMFI-108rCpk2Dqc1nMAkCdJ2Cgi5TbRAsg.GIF.rsvprzdz/췍.gif?type=s3" />]]></description>
+                <pubDate>Tue, 30 Jan 2024 19:43:19 +0900</pubDate>
+                <tag><![CDATA[아스가르드,칭호,퀘스트,아스,츄베룹,랩마스터,레비아,리코스,블루슈크스틱,매니아,게임,게임추천,넥슨게임,RPG,쌀먹게임,고전게임,2D온라인게임]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
+
+            <item>
+                <author>rsvprzdz</author>
+                <category><![CDATA[아스가르드 퀘스트]]></category>
+                <title><![CDATA[[아스가르드] 백설기덕의 용사 칭호퀘스트]]></title>
+                <link><![CDATA[https://blog.naver.com/rsvprzdz/223329215668?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/rsvprzdz/223329215668</guid>
+                
+                <description><![CDATA[원클릭 목차로 돌아가기 해당퀘스트는 필수퀘스트가 아닙니다. 시간빌게이츠가 아니라면 도전하지마십시오. 리코스는 진짜 생긴게 살벌하네요. 레비아 노가다 3부작 중 2부 백설기덕의 용사편입니다. 단순 노가다라서 저는 일주일정도 시간을 쪼개가며 쉬엄쉬엄하니 클리어해버렸습니다. (편법없이 눈덩이를 다 캐려니 좀 빡세긴 했어요) 백설기덕의 악보는 뭐.. 버리시거나.. 아니면 창고캐릭에 박아두시면 제가 혹시 나중에라도 듀얼벨트 퀘스트 공략을 올릴지도? (조금 귀찮긴 하군요) 재밌게 봐주셔서 감사합니다 재미없다구요? 궁금한 점은 댓글로 문의주세요. <img src="https://blogthumb.pstatic.net/MjAyNDAxMjFfMjI4/MDAxNzA1Nzc4ODE5NjIz.Gifa0k899Lg0j-Ohmg1kDe1JGPiazF6fxtOuR3y7QTsg.p9Wvxv6bH2S0xupDLDFG1Ef49efvSyaO7uGSDAoqCGQg.GIF.rsvprzdz/동장군.gif?type=s3" />]]></description>
+                <pubDate>Sun, 21 Jan 2024 17:10:11 +0900</pubDate>
+                <tag><![CDATA[아스가르드,아스,퀘스트,레비아,백설기덕의용사,백설기덕의악보,악보,백설기덕,눈사람,리코스,타폴스,눈싸움,눈덩이,눈더미,게임,게임추천,2D게임,쌀먹게임,재밌는게임,친구랑할만한게임]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
+
+            <item>
+                <author>rsvprzdz</author>
+                <category><![CDATA[아스가르드 퀘스트]]></category>
+                <title><![CDATA[[아스가르드] 산타복 만들기 퀘스트]]></title>
+                <link><![CDATA[https://blog.naver.com/rsvprzdz/223328865295?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/rsvprzdz/223328865295</guid>
+                
+                <description><![CDATA[원클릭 목차로 돌아가기 해당퀘스트는 필수퀘스트가 아닙니다. 시간빌게이츠가 아니라면 도전하지마십시오. 안녕하세요. 중2병걸린 엘더로드입니다 킄...큭 레비아 노가다 3부작 빨리 마무리해야지..라고 생각한지 어언 2개월이 지났네요. 겨울이 가기 전에 마무리해야겠다는 마음가짐으로 후다닥 3편을 업로드 할 예정입니다. 컨셉 개노잼이라구요? 재미없어도 재밌게 보십쇼 아시겠습니까? 아무튼 궁금한점은 댓글로 문의해주세요. <img src="https://blogthumb.pstatic.net/MjAyNDAxMjFfNDQg/MDAxNzA1Nzc2NDc4MjEy.NSE7W9Uu-uAlAvL-Q27NrZbgqU9kXwQJQAwCLbxd1ikg.FrjneCvIOsoMj5N0x20yvBfH80O1yFA5EII-o6WuVPwg.GIF.rsvprzdz/산타체포.gif?type=s3" />]]></description>
+                <pubDate>Sun, 21 Jan 2024 04:03:05 +0900</pubDate>
+                <tag><![CDATA[아스가르드,산타복,산타복만들기,퀘스트,아스,레비아,눈사람,눈덩이,나뭇가지,니지에,게임,게임추천,쌀먹게임,친구랑할만한게임,찍먹게임,2D온라인게임,넥슨게임,클래식RPG]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
+
+            <item>
+                <author>rsvprzdz</author>
+                <category><![CDATA[아스가르드 정보]]></category>
+                <title><![CDATA[[아스가르드] 룬시스템 [SP룬편]]]></title>
+                <link><![CDATA[https://blog.naver.com/rsvprzdz/223325148495?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/rsvprzdz/223325148495</guid>
+                
+                <description><![CDATA[SP룬에 대해 정리해보았습니다. 아무래도 공개된 정보가 제한적이다보니 조사가 오래걸렸네요. 신스킬인 멘트문명스킬에 대해선 모든 직업별스킬을 가지고있지도 않고, 홈페이지에 공시된 정보가 뒤죽박죽에 듬성듬성 누락된게 많아서, 혼자만의 힘으로는 취합이 어려울것 같네요 (모든캐릭의 신스킬을 가지고 있지를 않아서요 .. 운영진님들.. 제발테섭좀..) 궁금한점은 댓글로 문의해주세요. <img src="https://blogthumb.pstatic.net/MjAyNDAxMTZfMjM3/MDAxNzA1NDE1ODkwMjE0.5tulVrfaaNjI1mGAhZ-OK3nAO0E9fR4PH79oIUo_fnkg.18ATNBOHuvpjG01B-CyFWSvhZNyhLnQQzV2AqCmZcYMg.GIF.rsvprzdz/avengers-avengers-endgame.gif?type=s3" />]]></description>
+                <pubDate>Wed, 17 Jan 2024 12:27:09 +0900</pubDate>
+                <tag><![CDATA[아스가르드,룬시스템,SP룬,기도,리인포스,멘트문명스킬,신스킬,SP그룬,SP재감,SP시감,BP소모값,에디셔널어택,에디,익스텐드디스턴스,엑스트라타겟,타겟,리인포스이펙트,익스텐드이펙트,연계스킬,확장스킬,SP룬옵션,특수효과룬,특수공격룬,SP일반룬,SP룬강화비용,SP룬조합,넥슨게임,게임,게임추천,쌀먹게임]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
+
+            <item>
+                <author>rsvprzdz</author>
+                <category><![CDATA[아스가르드 정보]]></category>
+                <title><![CDATA[[아스가르드] 룬시스템 [일반룬편]]]></title>
+                <link><![CDATA[https://blog.naver.com/rsvprzdz/223323722087?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/rsvprzdz/223323722087</guid>
+                
+                <description><![CDATA[일반룬에 대해 정리해보았습니다. 정리하다보니 예상외로 길어져서 오래걸렸네요. 다음편은 SP룬에 대해 다뤄보겠습니다. 궁금한점은 댓글로 문의주세요. <img src="https://blogthumb.pstatic.net/MjAyNDAxMTZfMTcx/MDAxNzA1MzQ1Mzk4NDU4.lHbjeRpsO8Ou8zKcdGgNuWs2UWqv-j3R_TWpFQkIA2gg.2djETSwrVw9Q0ru3SxdPlLUQ9x8iEtjmpb2lBEclKgYg.JPEG.rsvprzdz/인피니티스톤.jpg?type=s3" />]]></description>
+                <pubDate>Tue, 16 Jan 2024 04:32:05 +0900</pubDate>
+                <tag><![CDATA[아스가르드,룬,룬의상자,룬상,그룬,그레이드룬,재사용대기시간감소,재감,시전시간감소,시감,버프디버프유지시간,법지,소모값감소,피마스감소,룬강화,룬조합,요정의눈물,요눈,강화비용,조합비,게임,게임추천,넥슨게임,고전게임,쌀먹게임,RPG게임]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
+
+            <item>
+                <author>rsvprzdz</author>
+                <category><![CDATA[아스가르드 치장]]></category>
+                <title><![CDATA[[아스가르드] [도안/치장]방패 모음집]]></title>
+                <link><![CDATA[https://blog.naver.com/rsvprzdz/223319657632?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/rsvprzdz/223319657632</guid>
+                
+                <description><![CDATA[방패만 모아보았습니다. 얼마안되네요. <img src="https://blogthumb.pstatic.net/MjAyNDAxMTFfNDQg/MDAxNzA0OTA3OTc2NDU4.BExyiSbKqZxvYLEXJWOExDEYnMgIPr300Hry_siewB4g.zUI-EJJJwU84-WU5sLf-aE-2-N0pT0SE_eUJxqmec3Ig.GIF.rsvprzdz/미스트랄쉴드.gif?type=s3" />]]></description>
+                <pubDate>Thu, 11 Jan 2024 21:09:32 +0900</pubDate>
+                <tag><![CDATA[아스가르드,치장,도안,방패,팔안고,팔안팬,팔매고,팔매토,토머방,뼈방패,쉴드,미쉴,루문방,엔젤윙쉴드,프로즌방패]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
+
+            <item>
+                <author>rsvprzdz</author>
+                <category><![CDATA[아스가르드 치장]]></category>
+                <title><![CDATA[[아스가르드] [도안/치장]무기 모음집]]></title>
+                <link><![CDATA[https://blog.naver.com/rsvprzdz/223318786376?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/rsvprzdz/223318786376</guid>
+                
+                <description><![CDATA[유니크와 레어, 단종치장도안 포스팅과 대부분 겹치지만 무기만 모아보기 편하게 별도로 포스팅해보았습니다. 다음은 방패류 업로드 예정입니다. <img src="https://blogthumb.pstatic.net/MjAyNDAxMTFfMzQg/MDAxNzA0OTAxNTc0OTMx.XdwFSdRorsZBWHEt08o4fDmBRD-PfV3aCBXOCAUe31Ig.GKmjSdK3r2XHC_9ixaX3RoPFkNfTbNakJwVlevaboZog.GIF.rsvprzdz/아톰로맨스오브.gif?type=s3" />]]></description>
+                <pubDate>Thu, 11 Jan 2024 02:05:54 +0900</pubDate>
+                <tag><![CDATA[아스가르드,치장,도안,무기,웨폰,도검,오러웨폰,플레임웨폰,미스트랄,일렉트릭,프로즌,흑마법서,프리티돌,마술봉,오리엔탈무기,사신도,우산,스피릿싸이커,수리검]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
+
+            <item>
+                <author>rsvprzdz</author>
+                <category><![CDATA[아스가르드 치장]]></category>
+                <title><![CDATA[[아스가르드] [도안/치장]한정판매, 이벤트(단종)]]></title>
+                <link><![CDATA[https://blog.naver.com/rsvprzdz/223317205694?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/rsvprzdz/223317205694</guid>
+                
+                <description><![CDATA[원클릭 목차로 돌아가기 이벤트정리하다가 눈알 빠지는줄 알았습니다. 빈칸은 작업예정입니다. 희귀도안 가지고계신 분들께 인게임 '홍보왕'으로 촬영 협조 요청드리고있습니다. (부디 거절하지 말아주세요 ㅎㅠㅠ) 아톰로맨스는 정말막막하네요 <img src="https://blogthumb.pstatic.net/MjAyNDAxMDlfMTE5/MDAxNzA0ODAwNDQ5Njkx.Kj0vUVBdhkv0BubGcUIkPM8Sq5HgUvo70FVxV3PBHF8g.TurucNWwL6TfKU15Lau1LipQ2QbD2YcYpqUNgA09Jaog.GIF.rsvprzdz/루돌프옷남닉.gif?type=s3" />]]></description>
+                <pubDate>Tue, 09 Jan 2024 16:11:32 +0900</pubDate>
+                <tag><![CDATA[아스가르드,아스,치장,도안,단종,희귀,이벤트도안,이벤트치장,한정판매]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
+
+            <item>
+                <author>rsvprzdz</author>
+                <category><![CDATA[아스가르드 치장]]></category>
+                <title><![CDATA[[아스가르드] [도안]디자인합성 레어 목록]]></title>
+                <link><![CDATA[https://blog.naver.com/rsvprzdz/223315520031?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/rsvprzdz/223315520031</guid>
+                
+                <description><![CDATA[원클릭 목차로 돌아가기 클릭하시면 좀 더 선명한 이미지로 보실 수 있습니다. 타락천사는 테섭 열리면 올릴게요.. 오리엔탈 모자류 촬영 도와주실분 '홍보왕'으로 쪽지 부탁드립니다 (굽신굽신) <img src="https://blogthumb.pstatic.net/MjAyNDAxMDdfNDYg/MDAxNzA0NjIxNTgwMjMx.fjSeappj-_BouYpBX0hBfcdhj4ZsJ1ZLreO8oD9ltFcg.HVpTDEinZAIGjARlo3WwzkGPMrMgK7aUUHv5wXKhBxgg.GIF.rsvprzdz/플레임랜스2.gif?type=s3" />]]></description>
+                <pubDate>Mon, 08 Jan 2024 01:31:07 +0900</pubDate>
+                <tag><![CDATA[아스가르드,치장,도안합성,디자인합성,레어,직업옷,1차,8차,플레임,오러,혼방무기,어벤져,흑마법서,직업모]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
+
+            <item>
+                <author>rsvprzdz</author>
+                <category><![CDATA[아스가르드 치장]]></category>
+                <title><![CDATA[[아스가르드] [도안]디자인합성 유니크 목록]]></title>
+                <link><![CDATA[https://blog.naver.com/rsvprzdz/223314495850?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/rsvprzdz/223314495850</guid>
+                
+                <description><![CDATA[원클릭 목차로 돌아가기 클릭하시면 좀 더 선명한 이미지로 보실 수 있습니다. 많은분들이 선뜻 도와주신 덕에 유니크 도감을 완성했네요 도와주신분들 다시 한 번 감사드립니다. <img src="https://blogthumb.pstatic.net/MjAyMzEyMzFfMTIz/MDAxNzA0MDAwMDc0MzIz.UpzvY3U3i1tAvCYtYpv3ZH56SeW82lUE1AfrAhtisYAg.GzKVcDu13KcIFUIf-u4KmdQFo4jA_U2g21vppmkPOHMg.GIF.rsvprzdz/토끼탈인형옷.gif?type=s3" />]]></description>
+                <pubDate>Sat, 06 Jan 2024 20:27:16 +0900</pubDate>
+                <tag><![CDATA[아스가르드,유니크,도안,도안합성,디자인합성,팔에매달린고양이,안기는팬더,팔매고,팔에안긴고양이,안고,안팬,도검,하트모,인페르노,체육복,스퀘어쉴드,파자마,세트이펙트,썸머,하이스쿨윈터,오리엔탈,일본전통,하카마,유치원복,토끼탈,물범,세일러냥,게임,게임추천,룩딸겜]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
+
+            <item>
+                <author>rsvprzdz</author>
+                <category><![CDATA[아스가르드 치장]]></category>
+                <title><![CDATA[[아스가르드] [여]마법의 한벌옷감 치장정보]]></title>
+                <link><![CDATA[https://blog.naver.com/rsvprzdz/223314398389?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/rsvprzdz/223314398389</guid>
+                
+                <description><![CDATA[원클릭 목차로 돌아가기 클릭하시면 좀 더 선명한 이미지로 보실 수 있습니다. 빈칸인 부분은 작업 예정입니다. <img src="https://blogthumb.pstatic.net/MjAyMzEyMzFfMTU1/MDAxNzAzOTU4OTEwNDE1.gDiwt048Tn31wAniryecDjAXR-EGeJfgayuI8KyEXVog.-2JjFHw0WGov_9qP5VPBKTkv6PCSnjVEmicG5OYwn8Ug.GIF.rsvprzdz/기품있는드레스2.gif?type=s3" />]]></description>
+                <pubDate>Sat, 06 Jan 2024 18:23:12 +0900</pubDate>
+                <tag><![CDATA[아스가르드,마법의,한벌옷감,한벌옷,치장,아바타]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
+
+            <item>
+                <author>rsvprzdz</author>
+                <category><![CDATA[아스가르드 치장]]></category>
+                <title><![CDATA[[아스가르드] [남]마법의 한벌옷감 치장정보]]></title>
+                <link><![CDATA[https://blog.naver.com/rsvprzdz/223314395229?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/rsvprzdz/223314395229</guid>
+                
+                <description><![CDATA[원클릭 목차로 돌아가기 클릭하시면 좀 더 선명한 이미지로 보실 수 있습니다. 빈칸인 부분은 작업예정입니다. <img src="https://blogthumb.pstatic.net/MjAyMzEyMzFfMTkg/MDAxNzAzOTU1MDY2MTIz.aFPkpDyUsExRmEpV030GJ5ACpI7EVmHatNmBzvSSNl0g.oX3tr3afFJfybe83bYROMupprMsf_rnkII1DoRz6YWsg.GIF.rsvprzdz/고풍스런_정장.gif?type=s3" />]]></description>
+                <pubDate>Sat, 06 Jan 2024 18:19:15 +0900</pubDate>
+                <tag><![CDATA[아스가르드,마법의,한벌옷감,한벌옷,치장,아바타]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
+
+            <item>
+                <author>rsvprzdz</author>
+                <category><![CDATA[아스가르드 치장]]></category>
+                <title><![CDATA[[아스가르드] [여]마법의 옷감 치장정보]]></title>
+                <link><![CDATA[https://blog.naver.com/rsvprzdz/223313965879?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/rsvprzdz/223313965879</guid>
+                
+                <description><![CDATA[원클릭 목차로 돌아가기 클릭하시면 좀 더 선명한 이미지로 보실 수 있습니다. 빈칸인 부분은 작업예정입니다. <img src="https://blogthumb.pstatic.net/MjAyMzEyMzFfMTk5/MDAxNzAzOTk2MzQ0Nzg4.nWz8jJZ0BSv7VcocyBSIfbo3ey9eFIYvmSWRsjOYdc8g.WgbeqLkUklbwoTUp8bRt09ZliKyyhOvRrbkWPbU9vBcg.GIF.rsvprzdz/치장성여왕의상.gif?type=s3" />]]></description>
+                <pubDate>Sat, 06 Jan 2024 04:08:50 +0900</pubDate>
+                <tag><![CDATA[아스가르드,치장성의상,여치장옷,마법의옷감,마잔향,도안,아바타]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
+
+            <item>
+                <author>rsvprzdz</author>
+                <category><![CDATA[아스가르드 치장]]></category>
+                <title><![CDATA[[아스가르드] [남]마법의 옷감 치장정보]]></title>
+                <link><![CDATA[https://blog.naver.com/rsvprzdz/223313587687?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/rsvprzdz/223313587687</guid>
+                
+                <description><![CDATA[원클릭 목차로 돌아가기 클릭하시면 좀 더 선명한 이미지로 보실 수 있습니다. 빈칸인 부분은 작업예정입니다. <img src="https://blogthumb.pstatic.net/MjAyMzEyMzFfMjQy/MDAxNzAzOTUyNDg4MTM1.mcBmVJB3RAxIMB1STHpn0OnDZkYYJtinRnRYlbsL4Tgg.J7mKO2kDzmg3Q6MABKe8CkDTtjCx9u1dP1FXCWUh4sMg.GIF.rsvprzdz/치장성국왕의상.gif?type=s3" />]]></description>
+                <pubDate>Fri, 05 Jan 2024 18:31:47 +0900</pubDate>
+                <tag><![CDATA[아스가르드,치장성의상,치장옷,마법의옷감,마잔향,도안,아바타]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
+
+            <item>
+                <author>rsvprzdz</author>
+                <category><![CDATA[아스가르드 치장]]></category>
+                <title><![CDATA[[아스가르드] [여]마법의 머리핀 치장정보]]></title>
+                <link><![CDATA[https://blog.naver.com/rsvprzdz/223312925736?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/rsvprzdz/223312925736</guid>
+                
+                <description><![CDATA[원클릭 목차로 돌아가기 이미지를 클릭하시면 좀 더 선명한 이미지로 보실 수 있습니다. 빈칸인 부분은 작업예정입니다. <img src="https://blogthumb.pstatic.net/MjAyNDAxMDRfOTMg/MDAxNzA0MzY0OTA2OTU5.SZtffmXTl34jD03GInVUolaCX53Otn6asaMogF0z65og.U3LTLoojRisu66IJsyQ9yIGDAK_MUiearrZOmlqQXo4g.GIF.rsvprzdz/후아.gif?type=s3" />]]></description>
+                <pubDate>Fri, 05 Jan 2024 03:11:23 +0900</pubDate>
+                <tag><![CDATA[아스가르드,치장,마법의머리핀,치장성모자,아바타,여자모자]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
+
+            <item>
+                <author>rsvprzdz</author>
+                <category><![CDATA[아스가르드 치장]]></category>
+                <title><![CDATA[[아스가르드] [남]마법의 머리핀 치장정보]]></title>
+                <link><![CDATA[https://blog.naver.com/rsvprzdz/223312922603?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/rsvprzdz/223312922603</guid>
+                
+                <description><![CDATA[원클릭 목차로 돌아가기 이미지를 클릭하시면 좀 더 선명한 이미지로 보실 수 있습니다. 테섭 캐시를 막아버렸네요.. 쩝.. <img src="https://blogthumb.pstatic.net/MjAyNDAxMDVfMTkz/MDAxNzA0MzkwNzE0MjI2.dFdSIYmsFWF2LFL82ygDbt7vCTTOodcC8j0jbQwH7zEg.DuqncQ1M0pytrT6O_iM_J7GFr-FLR5esUYv3j6AFXw4g.GIF.rsvprzdz/후아.gif?type=s3" />]]></description>
+                <pubDate>Fri, 05 Jan 2024 03:00:42 +0900</pubDate>
+                <tag><![CDATA[아스가르드,치장,마법의머리핀,치장성모자,아바타]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
+
+            <item>
+                <author>rsvprzdz</author>
+                <category><![CDATA[아스가르드 치장]]></category>
+                <title><![CDATA[[아스가르드] 아바타 시스템 2편(도안, 염색, 이펙트)]]></title>
+                <link><![CDATA[https://blog.naver.com/rsvprzdz/223311883647?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/rsvprzdz/223311883647</guid>
+                
+                <description><![CDATA[원클릭 목차로 돌아가기 룩딸시스템을 모두 정리해보았습니다. 염색약을 통한 헤어 염색도 다뤄볼까 했는데, 염색약은 많이 범용성이 떨어져 제외했습니다. 세트이펙트는 작업중에 있습니다. 호랑이세트와 여오리엔탈2셋 3셋, 세일러냥은 제가 없는 도안이라서 촬영섭외가 필요하겠네요. 치장정보 포스팅으로 뵙겠습니다. (70% 이상 작업 완료되면 하나씩 포스팅예정입니다) 궁금한점은 댓글로 문의주세요. 세트효과 2개 착용 시, 세트이펙트 관련 제보해주신 버찌요거님(몸리님) 감사합니다! <img src="https://blogthumb.pstatic.net/MjAyNDAxMDRfODEg/MDAxNzA0MzEyNzU3NzY4.wkN60rrZ-lrvh-G_XxY0XzBTO64zlUqIi5uVUzTJyU8g.pSjm_yS3CYHiyJ_WKjlzz0RBcwxJgmSw7Xz9DaPE9dIg.PNG.rsvprzdz/루렛.png?type=s3" />]]></description>
+                <pubDate>Thu, 04 Jan 2024 05:41:34 +0900</pubDate>
+                <tag><![CDATA[HEX값,RGB,찐검,찐흰,도안,치장,룩딸,도안추출,염색,랜염,커스텀무기한염색약,랜덤장비염색약,디자인,도안합성,세트이펙트,세트효과,이펙트,HEX값을]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
+
+            <item>
+                <author>rsvprzdz</author>
+                <category><![CDATA[아스가르드 치장]]></category>
+                <title><![CDATA[[아스가르드] 아바타 시스템 1편(치장성 장비)]]></title>
+                <link><![CDATA[https://blog.naver.com/rsvprzdz/223310228377?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/rsvprzdz/223310228377</guid>
+                
+                <description><![CDATA[원클릭 목차로 돌아가기 안녕하세요 엘더로드입니다. 치장시스템을 2편에 걸쳐 정리 한 뒤 치장아이템 목록을 작업할 예정입니다. 테스트서버가 자주 열리면 빠른 작업이 가능하겠지만 요즘 테섭이 자주 열리지 않아 꽤 오래걸릴것으로 예상됩니다. 치장아이템 목록작업은 틈나는대로 조금씩 채워나가면서 다른 포스팅도 계속 할 예정이니 자주 들러주세요. 혹시 인게임에서 희귀 치장류를 촬영요청할 경우도 있으니, 혹시라도 블로그 구독자분이시라면 혼쾌히 허락좀 부탁드리겠습니다 (_ _) 곧 룩딸시스템 2편(도안)편으로 뵙겠습니다. 감사합니다. 궁금한점은 댓글로 문의해주세요. <img src="https://blogthumb.pstatic.net/MjAyMzEyMzBfMTU3/MDAxNzAzOTQ2NzQ2OTg1.Wgckc33BmEGDbYhKawFVVpqPIjJYFL_-8tIz9G3V51wg.Fbnihc1QGQ3JT0chksBKmU4FYGd74xKCIRneDxKHlkgg.PNG.rsvprzdz/고인물.png?type=s3" />]]></description>
+                <pubDate>Tue, 02 Jan 2024 16:32:35 +0900</pubDate>
+                <tag><![CDATA[아스가르드,아스,넥슨,클래식RPG,돈슨,치장성,룩딸,아바타,노말아바타인챈트,프로즌,미스트랄,일렉,프쉴,프로즌스타,퍼즐조각,마잔향,마법의옷감,마법의머리핀,마법의한벌옷감,핸디,페어리테일]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
+
+            <item>
+                <author>rsvprzdz</author>
+                <category><![CDATA[아스가르드 퀘스트]]></category>
+                <title><![CDATA[[아스가르드] 익스트림웨폰/쉴드 제작 퀘스트]]></title>
+                <link><![CDATA[https://blog.naver.com/rsvprzdz/223306081035?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/rsvprzdz/223306081035</guid>
+                
+                <description><![CDATA[원클릭 목차로 돌아가기 해당퀘스트는 필수퀘스트가 아닙니다 (쓸데없는 짓에 가깝습니다) 익스트림 웨폰/쉴드 제작을 정리해보았습니다. 정리하며 느낀점: 아스가르드는 오래된 게임 치고 정보가 굉장히 제한적이다. 때문에 잘못되거나 부족한 정보가 있을 수 있습니다. 많은 제보 부탁드립니다. + 폴리마법진 2번은 정말 극악의 노가다였습니다. 제 성공여부가 궁금하신가요? 야차의 재료퀘스트 정보를 제공해주신 아스가르드 컴퍼니 eueu님 감사합니다. 전사의 리뉴얼된 얼음과일 획득과정을 상세하게 제보해주신 루크님 감사합니다 궁금하신점은 댓글로 문의주세요. <img src="https://blogthumb.pstatic.net/MjAyMzEyMjdfMTI4/MDAxNzAzNjU4ODkxOTY4.g6VB_wW2GFi9LSfV0o4Gf6P61MMEjii1hJlgzh5eDxUg.myzTE1SKtZ63XhZ_oYmolhET4mt73nfKaI5q9a3OyJQg.PNG.rsvprzdz/테트라.png?type=s3" />]]></description>
+                <pubDate>Thu, 28 Dec 2023 23:07:34 +0900</pubDate>
+                <tag><![CDATA[아스가르드,지존의증명,익스트림웨폰,익스트림쉴드,익스트림숄더블럭,익스,퀘스트,퍼플샤피,데쓰아이의눈알,아나캄의화살촉,아폴리나의한숨,망가진샤를르퐁,충성의인장,붉은칼장식,푸른너클장식,고대큐렉의결정,고대체인의결정,고탄력하프현,디바인마크,정체모를마법석,에메쓰의심장,침묵의수정구,기괴한연마석,아이드룬스톤,네프아몰스톤,폴리마법진,게임,게임추천,쌀먹게임,넥슨게임]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
+
+            <item>
+                <author>rsvprzdz</author>
+                <category><![CDATA[아스가르드 퀘스트]]></category>
+                <title><![CDATA[[아스가르드] 현상수배 퀘스트 총정리]]></title>
+                <link><![CDATA[https://blog.naver.com/rsvprzdz/223304154470?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/rsvprzdz/223304154470</guid>
+                
+                <description><![CDATA[원클릭 목차로 돌아가기 안녕하세요 엘더로드입니다. 현상수배 콜렉션 노가다를 해보았습니다. 쌩 무자본 초심자분들은 초반 현상수배 글로드보상이 은근히 짭짤하니, 생각날때 조금씩 완료하시면 되겠습니다. 하나씩 확인해가며 작성하긴 했는데, 피치못하게 오타가 나거나 칸이 밀려서 정보가 잘못되었을 수 있습니다. 댓글로 제보해주시면 수정하겠습니다. 오타제보 및 화론마을 정보 제공해주신 루크님 감사합니다(_ _) 150, 170, 200회 칭호 관련 제보해주신 아스가르드 컴퍼니 하느님 감사합니다 (_ _) 궁금한점은 댓글로 문의주세요. <img src="https://blogthumb.pstatic.net/MjAyMzEyMjZfMjA5/MDAxNzAzNTU0OTAxNjEx.WH_FKLDAu_tH-CorUSjrva411KQaAMjkPUMswJIa3Asg.02Cru8ZkP0d2H71NBQkbBJ6xzArFZeqa5unqjIXAql8g.JPEG.rsvprzdz/원티드페페.jpg?type=s3" />]]></description>
+                <pubDate>Wed, 27 Dec 2023 02:30:15 +0900</pubDate>
+                <tag><![CDATA[아스가르드,현상수배,퀘스트,글로드,노가다,게임,게임추천,RPG게임,고전게임,넥슨게임,찍먹게임,쌀먹게임,아기자기한그래픽,2D온라인게임]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
+
+            <item>
+                <author>rsvprzdz</author>
+                <category><![CDATA[아스가르드 이벤트]]></category>
+                <title><![CDATA[[아스가르드] 이아의축복: 크리스마스 2023 이벤트[종료]]]></title>
+                <link><![CDATA[https://blog.naver.com/rsvprzdz/223299260173?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/rsvprzdz/223299260173</guid>
+                
+                <description><![CDATA[이벤트종료 원클릭 목차로 돌아가기 <이벤트상점 목록> 월패스권이.. 5만원이라니.. 여타 게임의 패스권 가격과 괴리가 너무 심하긴 하네요. 구성품 총액에 비해 싸긴 하지만 이러면 이벤트가 아니고 그냥 캐시 할인을 숙제로 내준것과 다른게 없이 느껴집니다. 패스없이 받을수 있는 코인상점은 혜자네요. <img src="https://blogthumb.pstatic.net/MjAyMzEyMjBfMjY5/MDAxNzAzMDQ5NjUyMDk1.DWf0b5jsC6JphQ-hMK2jmBfmrO9FAGBHnTzkkS1_oRAg.NsPYOxx_vXfMA-jrVmkA53Zl5fAK83Lyzv-QrUP6w3Mg.GIF.rsvprzdz/클스마스페페.gif?type=s3" />]]></description>
+                <pubDate>Thu, 21 Dec 2023 11:24:28 +0900</pubDate>
+                <tag><![CDATA[아스가르드,이아의축복,이벤트,2023,크리스마스]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
+
+            <item>
+                <author>rsvprzdz</author>
+                <category><![CDATA[아스가르드 이벤트]]></category>
+                <title><![CDATA[[아스가르드] 야차 레벨달성 이벤트[종료]]]></title>
+                <link><![CDATA[https://blog.naver.com/rsvprzdz/223257463023?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/rsvprzdz/223257463023</guid>
+                
+                <description><![CDATA[이벤트종료 원클릭 목차로 돌아가기 배터지게 퍼주네요 본캐가 아니어도 야차 안키우면 호구인듯 궁금하신점은 댓글로 문의해주세요. <img src="https://blogthumb.pstatic.net/MjAyMzExMDZfMTcy/MDAxNjk5MjY5MDg4MjE0.1xg9_cpkvjEJOrSvWxArNhZDsAw7-ZSqk8f-OFGJBN0g.wBO4x7nHbBe6hyktvabkZDHmEJg8WsGAWbELZ8EYH28g.PNG.rsvprzdz/야차이벤.png?type=s3" />]]></description>
+                <pubDate>Mon, 06 Nov 2023 21:18:43 +0900</pubDate>
+                <tag><![CDATA[아스가르드,신규,직업,야차,전용이벤트,수호동물,패키지,글레어,세트,저울,드래곤보석]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
+
+            <item>
+                <author>rsvprzdz</author>
+                <category><![CDATA[아스가르드 이벤트]]></category>
+                <title><![CDATA[[아스가르드] 신규/복귀 웰컴 이벤트[종료]]]></title>
+                <link><![CDATA[https://blog.naver.com/rsvprzdz/223257401064?fromRss=true&trackingCode=rss]]></link>
+                <guid>https://blog.naver.com/rsvprzdz/223257401064</guid>
+                
+                <description><![CDATA[이벤트 종료 원클릭 목차로 돌아가기 지원패키지의 구성품이 많이 혜자입니다. 실질적으로 초보자분들에게 필요한 캐시아이템은 거의다 지원해주는 듯한 느낌이네요. 야차전용 지원이벤트는 별도로 포스팅할 예정입니다. 궁금하신점은 댓글로 문의해주세요. <img src="https://blogthumb.pstatic.net/MjAyMzExMDZfMTYy/MDAxNjk5MjY4NzYyNDQ3.JJnoC6yo5C43rlQHVR66FbOlJ8Rv12PVk-x2TL-7nJ4g.Omj-5PG3nT3quz-nEU_-0ySRMEL6dGbU32YfRmN-jy8g.PNG.rsvprzdz/어서와.png?type=s3" />]]></description>
+                <pubDate>Mon, 06 Nov 2023 20:05:35 +0900</pubDate>
+                <tag><![CDATA[아스가르드,신규,복귀,웰컴,이벤트,정착지원패키지,올인원풀팩,드래곤보석,해피클로버,마이소시아입주자,칭호]]></tag>
+                <activity:verb>http://activitystrea.ms/schema/1.0/post</activity:verb>
+                <activity:object-type>http://activitystrea.ms/schema/1.0/blog-entry</activity:object-type>
+            </item>
+
+        
+        
+    </channel>
+</rss>
