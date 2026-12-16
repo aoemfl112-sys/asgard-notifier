@@ -96,9 +96,9 @@ def send_to_me(access_token: str, post: Post) -> None:
 
 
 def load_credentials_from_env() -> tuple[str, str, str]:
-    rest_api_key = os.environ.get("KAKAO_REST_API_KEY", "")
-    refresh_token = os.environ.get("KAKAO_REFRESH_TOKEN", "")
-    client_secret = os.environ.get("KAKAO_CLIENT_SECRET", "")
+    rest_api_key = os.environ.get("KAKAO_REST_API_KEY", "").strip()
+    refresh_token = os.environ.get("KAKAO_REFRESH_TOKEN", "").strip()
+    client_secret = os.environ.get("KAKAO_CLIENT_SECRET", "").strip()
     if not rest_api_key or not refresh_token:
         raise KakaoError("KAKAO_REST_API_KEY 또는 KAKAO_REFRESH_TOKEN 환경변수가 없습니다.")
     return rest_api_key, refresh_token, client_secret

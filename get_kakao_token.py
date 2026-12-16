@@ -52,8 +52,8 @@ def main() -> int:
         print(login_url(sys.argv[2]))
         return 0
 
-    rest_api_key = os.environ.get("KAKAO_REST_API_KEY", "")
-    client_secret = os.environ.get("KAKAO_CLIENT_SECRET", "")
+    rest_api_key = os.environ.get("KAKAO_REST_API_KEY", "").strip()
+    client_secret = os.environ.get("KAKAO_CLIENT_SECRET", "").strip()
     code = os.environ.get("KAKAO_AUTH_CODE", "").strip()
     output_path = os.environ.get("NEW_REFRESH_TOKEN_FILE", "")
     if not (rest_api_key and code and output_path):
