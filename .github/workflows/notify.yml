@@ -2,7 +2,7 @@ name: 아스가르드 새 글 알림
 
 on:
   schedule:
-    - cron: "*/5 * * * *"   # 5분마다 (GitHub 사정으로 몇 분 늦어질 수 있음)
+    - cron: "*/5 * * * *"   # 5분마다! (GitHub 사정으로 몇 분 늦어질 수 있음)
   workflow_dispatch:
 
 concurrency:
