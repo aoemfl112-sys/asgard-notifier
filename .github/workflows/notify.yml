@@ -36,6 +36,8 @@ jobs:
           KAKAO_REFRESH_TOKEN: ${{ secrets.KAKAO_REFRESH_TOKEN }}
           NEW_REFRESH_TOKEN_FILE: ${{ runner.temp }}/new_refresh_token
           SEND_TEST: ${{ inputs.send_test || 'false' }}
+          NOTIFY_ENABLED: ${{ vars.NOTIFY_ENABLED }}
+          NOTIFY_OFF: ${{ vars.NOTIFY_OFF }}
         run: python main.py
 
       - name: 갱신된 카카오 토큰을 Secret에 저장

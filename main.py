@@ -16,6 +16,7 @@ import archive
 import config
 import kakao
 import state
+import switches
 from collect import collect_all
 from keywords import find_matched_keywords
 from sources.base import Post
@@ -84,11 +85,17 @@ def run() -> int:
         return 0
 
     new_posts = find_new_posts(posts, set(sent_keys))
+    # 꺼둔 알림 종류(및 키워드 전용 모드에서 키워드 없는 글)는 알림 없이 기록만 한다
+    muted = [p for p in new_posts if not switches.should_notify(p)]
     if config.ONLY_KEYWORD_POSTS:
-        # 키워드 없는 글은 알림 없이 기록만 한다
-        unmatched = [p for p in new_posts if not find_matched_keywords(p, config.WATCH_KEYWORDS)]
-        sent_keys.extend(p.unique_key for p in unmatched)
-        new_posts = [p for p in new_posts if p not in unmatched]
+        muted += [
+            p for p in new_posts
+            if p not in muted and not find_matched_keywords(p, config.WATCH_KEYWORDS)
+        ]
+    if muted:
+        sent_keys.extend(p.unique_key for p in muted)
+        new_posts = [p for p in new_posts if p not in muted]
+        logger.info("알림이 꺼진 종류라 %d건은 기록만 했습니다.", len(muted))
         if not new_posts:
             state.save_sent_keys(sent_keys)
             return 0
