@@ -27,6 +27,12 @@ def build_jobs() -> list[tuple[str, Callable[[], list[Post]]]]:
                 ),
             )
         )
+    jobs.append(
+        (
+            "디시 전체(키워드)",
+            lambda: dcinside.collect_keyword_posts(config.DC_GALLERY_ID, config.DC_ALL_POSTS_KEYWORDS),
+        )
+    )
     return jobs
 
 
