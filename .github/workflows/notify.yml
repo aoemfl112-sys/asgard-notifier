@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: "*/5 * * * *"   # 5분마다! (GitHub 사정으로 몇 분 늦어질 수 있음)
   workflow_dispatch:
+    inputs:
+      send_test:
+        description: "체크하면 최근 공식 글 1건을 테스트로 카톡 전송"
+        type: boolean
+        default: false
 
 concurrency:
   group: notify          # 이전 실행이 끝나기 전에 겹쳐 실행되지 않도록
@@ -30,6 +35,7 @@ jobs:
           KAKAO_CLIENT_SECRET: ${{ secrets.KAKAO_CLIENT_SECRET }}
           KAKAO_REFRESH_TOKEN: ${{ secrets.KAKAO_REFRESH_TOKEN }}
           NEW_REFRESH_TOKEN_FILE: ${{ runner.temp }}/new_refresh_token
+          SEND_TEST: ${{ inputs.send_test || 'false' }}
         run: python main.py
 
       - name: 갱신된 카카오 토큰을 Secret에 저장

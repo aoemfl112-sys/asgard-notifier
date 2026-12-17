@@ -49,6 +49,25 @@ def save_new_refresh_token(token: str) -> None:
     logger.info("리프레시 토큰이 갱신되어 Secret 업데이트를 요청합니다.")
 
 
+def send_test_message() -> int:
+    """수동 점검용: 가장 최근 공식 글 1건을 카톡으로 보낸다 (기록은 바꾸지 않음)."""
+    posts, _ = collect_all()
+    official = [p for p in posts if p.is_official] or posts
+    latest = max(official, key=lambda p: int(p.post_id))
+    rest_api_key, refresh_token, client_secret = kakao.load_credentials_from_env()
+    token_result = kakao.refresh_access_token(rest_api_key, refresh_token, client_secret)
+    if token_result.new_refresh_token:
+        save_new_refresh_token(token_result.new_refresh_token)
+    kakao.send_to_me(
+        token_result.access_token,
+        latest,
+        find_matched_keywords(latest, config.WATCH_KEYWORDS),
+        config.SEARCH_PAGE_URL,
+    )
+    logger.info("테스트 전송 완료: %s", latest.title)
+    return 0
+
+
 def run() -> int:
     posts, failed_jobs = collect_all()
     try:
@@ -109,7 +128,7 @@ def run() -> int:
 if __name__ == "__main__":
     logging.basicConfig(level=logging.INFO, format="%(levelname)s %(message)s")
     try:
-        sys.exit(run())
+        sys.exit(send_test_message() if os.environ.get("SEND_TEST") == "true" else run())
     except kakao.KakaoError as error:
         logger.error("카카오 오류: %s", error)
         sys.exit(1)
